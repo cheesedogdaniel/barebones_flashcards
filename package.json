@@ -1,0 +1,29 @@
+{
+  "name": "what-the-flip",
+  "version": "1.0.0",
+  "productName": "What the Flip",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac"
+  },
+  "build": {
+    "appId": "com.whattheflip.app",
+    "mac": {
+      "icon": "icon.icns",
+      "target": "dir"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer.js",
+      "index.html",
+      "styles.css",
+      "icon.icns"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
